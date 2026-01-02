@@ -1,4 +1,4 @@
-# krushit_avdev_shopping_app
+# krushit_shopping_app
 
 
 Project Layouts
